@@ -1,0 +1,10 @@
+requests
+beautifulsoup4
+python-dotenv
+ddgs
+flask
+flask-cors
+gunicorn
+boto3
+
+
